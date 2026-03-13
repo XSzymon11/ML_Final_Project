@@ -1,0 +1,6 @@
+artifact_location: file:///opt/airflow/mlruns/444132346007529343
+creation_time: 1767378210285
+experiment_id: '444132346007529343'
+last_update_time: 1767378210285
+lifecycle_stage: active
+name: automl_images

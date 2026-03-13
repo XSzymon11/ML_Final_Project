@@ -1,0 +1,15 @@
+artifact_uri: file:///opt/airflow/mlruns/444132346007529343/39588288c4d2423eac7e253ccae44160/artifacts
+end_time: 1767378404185
+entry_point_name: ''
+experiment_id: '444132346007529343'
+lifecycle_stage: active
+run_id: 39588288c4d2423eac7e253ccae44160
+run_name: efficientnet_b0
+run_uuid: 39588288c4d2423eac7e253ccae44160
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767378346786
+status: 3
+tags: []
+user_id: airflow

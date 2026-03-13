@@ -1,0 +1,6 @@
+artifact_location: file:///opt/airflow/mlruns/555360359288321323
+creation_time: 1767378190193
+experiment_id: '555360359288321323'
+last_update_time: 1767378190193
+lifecycle_stage: active
+name: automl_tabular

@@ -1,0 +1,1 @@
+A/B=50/50; train_on_A; eval_on_B+val

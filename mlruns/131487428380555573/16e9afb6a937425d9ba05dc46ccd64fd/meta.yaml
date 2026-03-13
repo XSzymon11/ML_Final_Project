@@ -1,0 +1,15 @@
+artifact_uri: file:///opt/airflow/mlruns/131487428380555573/16e9afb6a937425d9ba05dc46ccd64fd/artifacts
+end_time: 1767378270216
+entry_point_name: ''
+experiment_id: '131487428380555573'
+lifecycle_stage: active
+run_id: 16e9afb6a937425d9ba05dc46ccd64fd
+run_name: xgb_dask_small
+run_uuid: 16e9afb6a937425d9ba05dc46ccd64fd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767378201740
+status: 3
+tags: []
+user_id: airflow

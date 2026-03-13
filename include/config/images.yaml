@@ -1,0 +1,33 @@
+dataset: images
+source:
+  type: huggingface
+  hf_repo: Kaludi/data-csgo-weapon-classification
+
+  split: train
+
+  hf_image_col: image
+  hf_label_col: label
+
+paths:
+  raw_dir: /opt/airflow/data/images/raw
+  out_dir: /opt/airflow/data/images
+  reports_dir: /opt/airflow/reports
+
+dq:
+  min_images: 10
+  allowed_ext: [".jpg", ".jpeg", ".png"]
+
+prep:
+  val_ratio: 0.2
+  seed: 42
+
+ingest:
+  streaming: true
+  throttle_s: 0.35
+  max_workers: 1
+  max_items: 1100
+
+quality:
+  max_missing_ratio: 0.01
+  min_images: 500
+  allowed_ext: [".jpg", ".jpeg", ".png"]

@@ -1,0 +1,25 @@
+kaggle:
+  dataset: ealaxi/paysim1
+  file: PS_20174392719_1491204439457_log.csv
+
+schema:
+  target: isFraud
+  required_columns:
+    - step
+    - type
+    - amount
+    - nameOrig
+    - oldbalanceOrg
+    - newbalanceOrig
+    - nameDest
+    - oldbalanceDest
+    - newbalanceDest
+    - isFraud
+
+quality:
+  max_missing_ratio: 0.01
+  outlier_amount_quantile: 0.999
+
+prep:
+  out_dir: /opt/airflow/data/big/prep
+  out_file: big_prepared.parquet

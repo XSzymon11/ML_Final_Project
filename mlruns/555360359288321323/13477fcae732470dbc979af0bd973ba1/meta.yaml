@@ -1,0 +1,15 @@
+artifact_uri: file:///opt/airflow/mlruns/555360359288321323/13477fcae732470dbc979af0bd973ba1/artifacts
+end_time: 1767378213728
+entry_point_name: ''
+experiment_id: '555360359288321323'
+lifecycle_stage: active
+run_id: 13477fcae732470dbc979af0bd973ba1
+run_name: logreg
+run_uuid: 13477fcae732470dbc979af0bd973ba1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767378212177
+status: 3
+tags: []
+user_id: airflow

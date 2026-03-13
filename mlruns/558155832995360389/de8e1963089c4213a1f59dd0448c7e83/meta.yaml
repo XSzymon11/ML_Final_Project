@@ -1,0 +1,15 @@
+artifact_uri: file:///opt/airflow/mlruns/558155832995360389/de8e1963089c4213a1f59dd0448c7e83/artifacts
+end_time: 1767378529356
+entry_point_name: ''
+experiment_id: '558155832995360389'
+lifecycle_stage: active
+run_id: de8e1963089c4213a1f59dd0448c7e83
+run_name: tabular_incr
+run_uuid: de8e1963089c4213a1f59dd0448c7e83
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767378525761
+status: 3
+tags: []
+user_id: airflow

@@ -1,0 +1,6 @@
+artifact_location: file:///opt/airflow/mlruns/686577036424586201
+creation_time: 1767378518353
+experiment_id: '686577036424586201'
+last_update_time: 1767378518353
+lifecycle_stage: active
+name: retrain_big_stage2

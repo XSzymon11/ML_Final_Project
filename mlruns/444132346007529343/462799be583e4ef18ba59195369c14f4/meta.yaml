@@ -1,0 +1,15 @@
+artifact_uri: file:///opt/airflow/mlruns/444132346007529343/462799be583e4ef18ba59195369c14f4/artifacts
+end_time: 1767378288302
+entry_point_name: ''
+experiment_id: '444132346007529343'
+lifecycle_stage: active
+run_id: 462799be583e4ef18ba59195369c14f4
+run_name: resnet18
+run_uuid: 462799be583e4ef18ba59195369c14f4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767378219830
+status: 3
+tags: []
+user_id: airflow

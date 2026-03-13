@@ -1,0 +1,6 @@
+artifact_location: file:///opt/airflow/mlruns/626690602474669079
+creation_time: 1767378782521
+experiment_id: '626690602474669079'
+last_update_time: 1767378782521
+lifecycle_stage: active
+name: retrain_images_stage2_compare

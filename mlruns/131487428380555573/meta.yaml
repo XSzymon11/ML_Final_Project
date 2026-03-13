@@ -1,0 +1,6 @@
+artifact_location: file:///opt/airflow/mlruns/131487428380555573
+creation_time: 1767378189401
+experiment_id: '131487428380555573'
+last_update_time: 1767378189401
+lifecycle_stage: active
+name: automl_big

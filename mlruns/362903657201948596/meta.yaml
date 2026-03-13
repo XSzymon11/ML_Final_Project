@@ -1,0 +1,6 @@
+artifact_location: file:///opt/airflow/mlruns/362903657201948596
+creation_time: 1767378534147
+experiment_id: '362903657201948596'
+last_update_time: 1767378534147
+lifecycle_stage: active
+name: retrain_tabular_stage2_compare

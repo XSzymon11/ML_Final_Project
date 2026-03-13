@@ -1,0 +1,6 @@
+artifact_location: file:///opt/airflow/mlruns/558155832995360389
+creation_time: 1767378517022
+experiment_id: '558155832995360389'
+last_update_time: 1767378517022
+lifecycle_stage: active
+name: retrain_tabular_stage2

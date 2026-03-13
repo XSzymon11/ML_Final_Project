@@ -1,0 +1,24 @@
+{
+  "manifest_csv": "/opt/airflow/data/images/manifest.csv",
+  "rows_total": 1100,
+  "rows_ok": 1100,
+  "missing_path_ratio": 0.0,
+  "missing_label_ratio": 0.0,
+  "exists_ratio": 1.0,
+  "ext_ok_ratio": 1.0,
+  "dup_paths": 0,
+  "labels": {
+    "0": 100,
+    "1": 100,
+    "2": 100,
+    "3": 100,
+    "4": 100,
+    "5": 100,
+    "6": 100,
+    "7": 100,
+    "8": 100,
+    "9": 100,
+    "10": 100
+  },
+  "success": true
+}
